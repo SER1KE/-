@@ -5,7 +5,7 @@
     "2026-11-29T06:30:00+02:00|2.1",
     "2026-11-29T12:00:00+02:00|2.1"
   ],
-  "emergency_active": true,
+  "emergency_active": false,
   "initialized": true,
   "last_update_id": 722119677
 }
