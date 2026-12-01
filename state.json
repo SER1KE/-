@@ -1,9 +1,8 @@
 {
   "warned": [
-    "2026-11-29T12:00:00+02:00|2.1",
     "2026-11-30T05:00:00+02:00|2.1"
   ],
   "emergency_active": true,
   "initialized": true,
-  "last_update_id": 722119682
+  "last_update_id": 722119684
 }
