@@ -1,6 +1,6 @@
 {
   "warned": [],
-  "emergency_active": false,
+  "emergency_active": true,
   "initialized": true,
   "last_update_id": 722119692
 }
